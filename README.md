@@ -18,7 +18,7 @@ Scores each email from 0 to 100.
 
 Writes an HTML audit report.
 
-Run it
+## Run it
 
 Install Python 3.10 or newer.
 
@@ -44,7 +44,7 @@ Checked the detailed analysis of phish-parcel-fee.eml.
 
 Generated an HTML audit report.
 
-Handling the samples
+## Handling the samples
 
 The practice emails are made up. Their domains end in .example or .test and their IP addresses are reserved for documentation. Mail Check only reads the files; it never opens a link or an attachment.
 
@@ -55,10 +55,10 @@ I learned how to analyse email headers, authentication results, sender domains a
 ## Screenshots
 
 ### 1. Automated Tests Passed
-![Automated Tests](screenshots/01-tests-passed.png)
+![Automated Tests](tests-passed.png)
 
 ### 2. Email Analysis
-![Email Analysis](screenshots/02-email-analysis.png)
+![Email Analysis](email-analysis.png)
 
 ### 3. Inbox Summary
-![Inbox Summary](screenshots/03-inbox-summary.png)
+![Inbox Summary](inbox-summary.png)
