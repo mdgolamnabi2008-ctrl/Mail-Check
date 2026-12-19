@@ -1,0 +1,3 @@
+I would report all six emails starting with "phish-" as phishing. They use suspicious sender domains, urgent language, requests for sensitive information or payments, suspicious links, or unsafe attachments. The four emails starting with "legit-" have no detected phishing signs.
+
+The strongest signs are mismatched link destinations and sender domains that imitate trusted organisations. One limitation is that SPF, DKIM and DMARC can all pass even when an authenticated domain impersonates a different organisation, as seen in the new-sign-in email. Therefore, authentication results alone cannot prove that an email is genuine.
