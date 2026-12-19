@@ -1,10 +1,10 @@
-Mail Check
+## Mail Check
 
 A command-line tool that reads emails saved as .eml files, lists the signs that each one is phishing, gives it a risk score and writes an audit report. It never opens a link or an attachment.
 
-Built for: Workora Cyber Security, Task 3 (Email Risk Analyzer)
+Built for: Workora Cyber Security, Task 4 (Email Risk Analyzer)
 
-What it does
+## What it does
 
 Reads the sender, Reply-To, Return-Path and the servers the email passed through.
 
@@ -34,7 +34,7 @@ python mailcheck.py data/inbox --report report.html --notes notes.txt
 Run automated checks:
 python check.py
 
-How I checked it
+## How I checked it
 
 All 16 automated checks passed.
 
@@ -48,6 +48,17 @@ Handling the samples
 
 The practice emails are made up. Their domains end in .example or .test and their IP addresses are reserved for documentation. Mail Check only reads the files; it never opens a link or an attachment.
 
-What this project taught me
+## What this project taught me
 
 I learned how to analyse email headers, authentication results, sender domains and suspicious links using Python. Fixing errors and passing the tests improved my debugging skills. Next, I want to improve the tool and learn more about email security.
+
+## Screenshots
+
+### 1. Automated Tests Passed
+![Automated Tests](screenshots/01-tests-passed.png)
+
+### 2. Email Analysis
+![Email Analysis](screenshots/02-email-analysis.png)
+
+### 3. Inbox Summary
+![Inbox Summary](screenshots/03-inbox-summary.png)
